@@ -1,0 +1,15 @@
+# 実験データと解析結果はリポジトリに含めない
+*.xlsx
+*.xls
+*.csv
+*.npz
+*.zip
+*.png
+*.pdf
+*.pptx
+*_analysis/
+*_rayleigh/
+
+__pycache__/
+*.pyc
+.venv/
